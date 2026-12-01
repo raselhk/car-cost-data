@@ -21,11 +21,13 @@ Every figure in these datasets comes from the sources below, as cited in the ori
 - Texas Comptroller, Motor Vehicle Sales and Use Tax (6.25%, standard presumptive value)
 - Tennessee Department of Revenue, Automotive Dealership Manual (single-article tax and the $1,600 local cap)
 - Washington Department of Revenue, Motor Vehicle Sales/Use Tax (0.5% from January 1, 2026)
-- Washington Department of Revenue, Luxury Motor Vehicle Tax (8% over $100,000 from 2026)
+- Washington Department of Revenue, Luxury Motor Vehicle Tax (8%; deduction $100,000 from January 1, 2026, $102,000 from July 1, 2026, then up 2% each July)
 - Kentucky Office of State Budget Director, Motor Vehicle Usage Tax report (no trade-in allowance on new vehicles)
 - Iowa Code 321.105A (fee for new registration and the same-owner trade-in rule)
 - Chicago Auto Show, "New Illinois Law Removes Trade-In Tax Credit Cap" (effective January 1, 2022)
 - Oklahoma Policy Institute, Motor Vehicle Taxes (3.25% excise and 1.25% sales tax)
+- Oklahoma Legislature, HB 1183 enrolled (excise on the actual sales price before any trade-in credit, effective July 1, 2026)
+- Michigan Administrative Code R 205.15, Trade-in deduction ($12,000 in 2026, up $1,000 each January 1, full value from January 1, 2029)
 
 ## EV registration fees by state (`ev-registration-fees-by-state-2026.csv`)
 
